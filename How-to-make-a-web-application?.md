@@ -12,3 +12,4 @@ In this wiki I want to show how to make a web-application by using [Django](http
 There is another tool to make web application through python which is [Flask](http://flask.pocoo.org). 
 
 I choose Django for making web application because as I searched I found more documents about Django. 
+I didn't try Flask and so you cannot find information about differences between Django and Flask in this wiki I only want to share all experiences I gained with Django and how I ran Matlab with Django. 
