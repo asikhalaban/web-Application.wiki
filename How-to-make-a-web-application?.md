@@ -6,3 +6,9 @@ I am a college student and I did some coding in some of my courses but I didn't 
 You have lots of application which you wrote them in Python and Matlab or other languages so to share them you need a tool which can run them and while show how they are working so web-application can do it for you.
 
 In this wiki I want to show how to make a web-application by using [Django](https://www.djangoproject.com)
+
+## What is Django?
+"Django is a high-level Python Web framework that encourages rapid development and clean, pragmatic design. Built by experienced developers, it takes care of much of the hassle of Web development, so you can focus on writing your app without needing to reinvent the wheel."[1](https://www.djangoproject.com)
+There is another tool to make web application through python which is [Flask](http://flask.pocoo.org). 
+
+I choose Django for making web application because as I searched I found more documents about Django. 
